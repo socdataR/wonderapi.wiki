@@ -1,0 +1,1 @@
+July 20, 2017 -- meet at Lehman and discuss overview of project
