@@ -14,3 +14,4 @@ The [wondr](https://github.com/hrbrmstr/wondr) package makes life a little easie
 
 ### Basic Structure of the Package (draft)
 
+![flowchart](https://github.com/socdataR/natality/blob/develop/natalityflow.pdf)
