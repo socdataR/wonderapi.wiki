@@ -11,3 +11,6 @@ The data available in each is not identical. Geographical data is only available
 There are many variables (such as paternity variables) in the downloadable files that are _not_ available through web application nor the Wonder API.
 
 The [wondr](https://github.com/hrbrmstr/wondr) package makes life a little easier but does not remove the challenge of setting up the queries, and the documentation is very scant. The API queries closely match the web application, so understanding it is key to understanding how to set up a query.  
+
+### Basic Structure of the Package (draft)
+
