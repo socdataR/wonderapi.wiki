@@ -4,10 +4,7 @@
 * data needed: `dbnamelookup`
 
 ### Not exported:
-
-**`make_codebook_vignette(dbcode)`**
-* calls: `agree_and_scrape(dbname, dbcode, submit)`, `process_item(thisrow)`, `unpack(item)`
-* data needed: `dbnamelookup`, `query_defaults`
+**`agree_and_scrape(dbname, dbcode, submit)`**
 
 **`check_and_assign(field)`**
 
@@ -18,6 +15,10 @@
 **`getrows(thisrow, numcol)`**
 
 **`label_to_code(list_with_labels, dbcode)`**
+
+**`make_codebook_vignette(dbcode)`**
+* calls: `agree_and_scrape(dbname, dbcode, submit)`, `process_item(thisrow)`, `unpack(item)`
+* data needed: `dbnamelookup`, `query_defaults`
 
 **`make_label_lookup(db)`**
 * calls: `agree_and_scrape(dbname, dbcode, submit)`
