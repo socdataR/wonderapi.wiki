@@ -1,30 +1,33 @@
 ### Exported:
 **`getData(agree, db, querylist, add)`**
-* calls exported functions: `make_query_table(query_result)`, (`wondr::make_query(wobj, database_id)`)
-* calls internal functions: `combine_lists(list1, list2)`, `label_to_code(list_with_labels, dbcode)`
+* calls : `combine_lists(list1, list2)`, `label_to_code(list_with_labels, dbcode)`, `make_query_table(query_result)`, (`wondr::make_query(wobj, database_id)`)
 * data needed: `dbnamelookup`
-
-**`make_codebook_vignette(dbcode)`**
-* calls exported function: `agree_and_scrape(dbname, dbcode, submit)`
-* calls internal functions: `process_item(thisrow)`, `unpack(item)`
-* data needed: `dbnamelookup`, `query_defaults`
-
-**`make_label_lookup(db)`**
-* calls internal function: `agree_and_scrape(dbname, dbcode, submit)`
-* data needed: `dbnamelookup`
-
-**`make_query_list(filename)`**
-* calls internal function: `make_param_list(param_node)`
-
-**`make_query_table(query_result)`**
-* calls internal functions: `getrows(thisrow, numcol)`, `conditional_as.numeric(.x)`, `replaceNAs(x)`
 
 ### Not exported:
+
+**`make_codebook_vignette(dbcode)`**
+* calls: `agree_and_scrape(dbname, dbcode, submit)`, `process_item(thisrow)`, `unpack(item)`
+* data needed: `dbnamelookup`, `query_defaults`
+
 **`check_and_assign(field)`**
+
+**`combine_lists(list1, list2)`**
 
 **`conditional_as.numeric(.x)`**
 
 **`getrows(thisrow, numcol)`**
+
+**`label_to_code(list_with_labels, dbcode)`**
+
+**`make_label_lookup(db)`**
+* calls: `agree_and_scrape(dbname, dbcode, submit)`
+* data needed: `dbnamelookup`
+
+**`make_query_list(filename)`**
+* calls: `make_param_list(param_node)`
+
+**`make_query_table(query_result)`**
+* calls: `getrows(thisrow, numcol)`, `conditional_as.numeric(.x)`, `replaceNAs(x)`
 
 **`process_item(thisrow)`**
 * data needed: `label_list`
