@@ -1,7 +1,6 @@
 ### Exported:
 **`make_codebook_vignette(dbcode)`**
-* calls exported functions: `agree_and_scrape(dbname, dbcode, submit)`
-* calls internal functions: `process_item(thisrow)`, `unpack(item)`
+* calls internal functions: `agree_and_scrape(dbname, dbcode, submit)`, `process_item(thisrow)`, `unpack(item)`
 * data needed: dbnamelookup
 
 ### Not exported:
