@@ -1,3 +1,5 @@
+
+
 ### Exported:
 **`getData(agree, db, querylist, add)`**
 * calls : `combine_lists(list1, list2)`, `label_to_code(list_with_labels, dbcode)`, `make_query_table(query_result)`, (`wondr::make_query(wobj, database_id)`)
