@@ -30,6 +30,8 @@
 * calls: `agree_and_scrape(dbname, dbcode, submit)`
 * data needed: `dbnamelookup`
 
+**`make_param_list()`**
+
 **`make_query_list(filename)`**
 * calls: `make_param_list(param_node)`
 
