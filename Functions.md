@@ -1,4 +1,4 @@
-
+![main flows of data](https://github.com/socdataR/wonderapi/blob/master/data-raw/main%20flows%20of%20data.png)
 
 ### Exported:
 **`getData(agree, db, querylist, add)`**
