@@ -13,4 +13,4 @@ compare label_to_code and process_item... why doesn't Gender appear for VM_D76.M
 Wny doesn't this work?  
 > mylist <- list(list("And By", "Ten-Year Age Groups"))  
 > getData(TRUE, "Detailed Mortality", mylist)  
-
+mylist <- list(list("Month", "2", "3")) doesn't work  
