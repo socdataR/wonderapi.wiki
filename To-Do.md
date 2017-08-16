@@ -6,7 +6,8 @@ Add radio buttons behind the scenes -- so user doesn't have to use O_ parameters
 Add note about advanced options  
 Add agree default to FALSE, move to end  
 Add import versions  
+Add note to try query with codes instead of names if the query works on the CDC Wonder web interface  
 
 **Specific**
-compare label_to_code and process_item... why doesn't Gender appear for VM_D76.M6_D76.V7 in the codebook?
+compare label_to_code and process_item... why doesn't Gender appear for VM_D76.M6_D76.V7 in the codebook?  
 
